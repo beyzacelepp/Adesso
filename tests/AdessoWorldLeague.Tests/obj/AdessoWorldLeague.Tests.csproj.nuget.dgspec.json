@@ -1,0 +1,322 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/U05730/Desktop/Adessocase/tests/AdessoWorldLeague.Tests/AdessoWorldLeague.Tests.csproj": {}
+  },
+  "projects": {
+    "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/AdessoWorldLeague.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/AdessoWorldLeague.Application.csproj",
+        "projectName": "AdessoWorldLeague.Application",
+        "projectPath": "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/AdessoWorldLeague.Application.csproj",
+        "packagesPath": "/Users/U05730/.nuget/packages/",
+        "outputPath": "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/U05730/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Domain/AdessoWorldLeague.Domain.csproj": {
+                "projectPath": "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Domain/AdessoWorldLeague.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "AutoMapper.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[12.0.0, )"
+            },
+            "FluentValidation.DependencyInjectionExtensions": {
+              "target": "Package",
+              "version": "[12.0.0, )"
+            },
+            "MediatR": {
+              "target": "Package",
+              "version": "[13.1.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.202/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Domain/AdessoWorldLeague.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Domain/AdessoWorldLeague.Domain.csproj",
+        "projectName": "AdessoWorldLeague.Domain",
+        "projectPath": "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Domain/AdessoWorldLeague.Domain.csproj",
+        "packagesPath": "/Users/U05730/.nuget/packages/",
+        "outputPath": "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/U05730/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.202/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Infrastructure/AdessoWorldLeague.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Infrastructure/AdessoWorldLeague.Infrastructure.csproj",
+        "projectName": "AdessoWorldLeague.Infrastructure",
+        "projectPath": "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Infrastructure/AdessoWorldLeague.Infrastructure.csproj",
+        "packagesPath": "/Users/U05730/.nuget/packages/",
+        "outputPath": "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/U05730/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/AdessoWorldLeague.Application.csproj": {
+                "projectPath": "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/AdessoWorldLeague.Application.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.202/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/U05730/Desktop/Adessocase/tests/AdessoWorldLeague.Tests/AdessoWorldLeague.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/U05730/Desktop/Adessocase/tests/AdessoWorldLeague.Tests/AdessoWorldLeague.Tests.csproj",
+        "projectName": "AdessoWorldLeague.Tests",
+        "projectPath": "/Users/U05730/Desktop/Adessocase/tests/AdessoWorldLeague.Tests/AdessoWorldLeague.Tests.csproj",
+        "packagesPath": "/Users/U05730/.nuget/packages/",
+        "outputPath": "/Users/U05730/Desktop/Adessocase/tests/AdessoWorldLeague.Tests/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/U05730/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/AdessoWorldLeague.Application.csproj": {
+                "projectPath": "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/AdessoWorldLeague.Application.csproj"
+              },
+              "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Domain/AdessoWorldLeague.Domain.csproj": {
+                "projectPath": "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Domain/AdessoWorldLeague.Domain.csproj"
+              },
+              "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Infrastructure/AdessoWorldLeague.Infrastructure.csproj": {
+                "projectPath": "/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Infrastructure/AdessoWorldLeague.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "FluentAssertions": {
+              "target": "Package",
+              "version": "[8.8.0, )"
+            },
+            "MSTest": {
+              "target": "Package",
+              "version": "[3.6.4, )"
+            },
+            "Microsoft.EntityFrameworkCore.InMemory": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.12.0, )"
+            },
+            "Moq": {
+              "target": "Package",
+              "version": "[4.20.72, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.202/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

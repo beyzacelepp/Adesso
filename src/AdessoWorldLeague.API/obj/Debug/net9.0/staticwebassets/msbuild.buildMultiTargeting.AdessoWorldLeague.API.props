@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/AdessoWorldLeague.API.props" />
+</Project>

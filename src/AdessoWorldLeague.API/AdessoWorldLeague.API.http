@@ -1,0 +1,6 @@
+@AdessoWorldLeague.API_HostAddress = http://localhost:5177
+
+GET {{AdessoWorldLeague.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,16 @@
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/bin/Debug/net9.0/AdessoWorldLeague.Application.deps.json
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/bin/Debug/net9.0/AdessoWorldLeague.Application.dll
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/bin/Debug/net9.0/AdessoWorldLeague.Application.pdb
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/bin/Debug/net9.0/AdessoWorldLeague.Domain.dll
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/bin/Debug/net9.0/AdessoWorldLeague.Domain.pdb
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/obj/Debug/net9.0/AdessoWorldLeague.Application.csproj.AssemblyReference.cache
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/obj/Debug/net9.0/AdessoWorldLeague.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/obj/Debug/net9.0/AdessoWorldLeague.Application.AssemblyInfoInputs.cache
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/obj/Debug/net9.0/AdessoWorldLeague.Application.AssemblyInfo.cs
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/obj/Debug/net9.0/AdessoWorldLeague.Application.csproj.CoreCompileInputs.cache
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/obj/Debug/net9.0/AdessoWo.F1A5A8DC.Up2Date
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/obj/Debug/net9.0/AdessoWorldLeague.Application.dll
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/obj/Debug/net9.0/refint/AdessoWorldLeague.Application.dll
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/obj/Debug/net9.0/AdessoWorldLeague.Application.pdb
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/obj/Debug/net9.0/ref/AdessoWorldLeague.Application.dll
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Application/obj/Debug/net9.0/AdessoWorldLeague.Application.sourcelink.json

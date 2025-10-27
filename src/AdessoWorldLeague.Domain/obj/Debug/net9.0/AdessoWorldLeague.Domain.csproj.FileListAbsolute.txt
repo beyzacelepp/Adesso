@@ -1,0 +1,12 @@
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Domain/bin/Debug/net9.0/AdessoWorldLeague.Domain.deps.json
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Domain/bin/Debug/net9.0/AdessoWorldLeague.Domain.dll
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Domain/bin/Debug/net9.0/AdessoWorldLeague.Domain.pdb
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Domain/obj/Debug/net9.0/AdessoWorldLeague.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Domain/obj/Debug/net9.0/AdessoWorldLeague.Domain.AssemblyInfoInputs.cache
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Domain/obj/Debug/net9.0/AdessoWorldLeague.Domain.AssemblyInfo.cs
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Domain/obj/Debug/net9.0/AdessoWorldLeague.Domain.csproj.CoreCompileInputs.cache
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Domain/obj/Debug/net9.0/AdessoWorldLeague.Domain.dll
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Domain/obj/Debug/net9.0/refint/AdessoWorldLeague.Domain.dll
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Domain/obj/Debug/net9.0/AdessoWorldLeague.Domain.pdb
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Domain/obj/Debug/net9.0/ref/AdessoWorldLeague.Domain.dll
+/Users/U05730/Desktop/Adessocase/src/AdessoWorldLeague.Domain/obj/Debug/net9.0/AdessoWorldLeague.Domain.sourcelink.json
